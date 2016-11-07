@@ -2,6 +2,6 @@
 
 ## I) Fonctions Obligatoires
 
-`function inputButton(idPylon, idButton)`
+* `function inputButton(idPylon, idButton)`
 
-`function tick(nbTick)`
+* `function tick(nbTick)`
