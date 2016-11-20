@@ -4,7 +4,7 @@ Format du fichier de configuration:
 
 <scenario>
 
-    <teams nbTeams="2"> `Test`
+    <teams nbTeams="2"> #commentaire
         <team teamId="0">
             <teamShortName>AAC</teamShortName>
             <teamName>Association Airsoft Celloise</teamName>
