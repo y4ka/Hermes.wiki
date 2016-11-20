@@ -1,10 +1,10 @@
 # Fichier de configuration XML
 
-Format du fichier de configuration:
+Exemple de fichier de configuration:
 
 <scenario>
 
-    <teams nbTeams="2"> **commentaire**
+    <teams nbTeams="2">
         <team teamId="0">
             <teamShortName>AAC</teamShortName>
             <teamName>Association Airsoft Celloise</teamName>
