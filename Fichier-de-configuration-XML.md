@@ -54,3 +54,6 @@ Exemple de fichier de configuration:
     </pylons>
     
 </scenario>
+
+Definition des balises:
+
