@@ -57,3 +57,7 @@ Exemple de fichier de configuration:
 
 Definition des balises:
 
+* <teamShortName> String - Nom raccourcis de l'équipe.
+* <teamName> String - Nom complet de l'équipe.
+* <spawnAllowed> Boolean - Autorise ou non l'équipe à respawn.
+* <spawnNumber> int - Nombre de points de respawn disponible pour cette équipe au lancement de la partie.
